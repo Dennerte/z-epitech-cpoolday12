@@ -3,3 +3,14 @@
 A C exercise in Unix file input and output. The `cat/` program reads and copies input to standard output, using the shared helper library for supporting operations.
 
 Completed as part of the Epitech Barcelona minor.
+
+## Build and run
+
+From the repository root in a Linux shell, with Make and Clang installed:
+
+```sh
+make -C cat
+./cat/cat input.txt
+```
+
+Replace `input.txt` with an existing file.
